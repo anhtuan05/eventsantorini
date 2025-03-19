@@ -9,7 +9,6 @@ import HeroSection from "@/containers/aboutPage/heroSection/heroSection";
 import ScaleRange from "@/containers/aboutPage/scaleRange/scaleRange";
 import ServiceProcess from "@/containers/aboutPage/serviceProcess/serviceProcess";
 import StatsHighlight from "@/containers/aboutPage/statsHighlight/statsHighlight";
-import { mockCarouselServices } from '@/services/fireBase/mockData';
 import SocialButtons from '@/components/button/flatButton/socialButtons';
 import { Image } from '@/services/fireBase/adminServices/type';
 import { getImages } from '@/services/fireBase/adminServices/dbServices';

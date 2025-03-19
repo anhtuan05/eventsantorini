@@ -20,7 +20,7 @@ export default function AdminLogin() {
         try {
             await login(email, password);
             router.push("/dashboard");
-        } catch (err) {
+        } catch (_) {
             setError("Invalid credentials. Please try again.");
         } finally {
             setIsLoading(false);
@@ -34,7 +34,7 @@ export default function AdminLogin() {
         try {
             await loginWithGoogle();
             router.push("/dashboard");
-        } catch (err) {
+        } catch (_) {
             setError("Google login failed. Please try again.");
         } finally {
             setIsLoading(false);

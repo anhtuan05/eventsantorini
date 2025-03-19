@@ -1,6 +1,6 @@
 import { db } from "@/services/fireBase/configFirebase";
 import { User, Project, Image } from "@/services/fireBase/adminServices/type";
-import { collection, getDocs, doc, setDoc, deleteDoc, updateDoc, addDoc } from "firebase/firestore";
+import { collection, getDocs, doc, deleteDoc, updateDoc, addDoc } from "firebase/firestore";
 
 const usersCollection = collection(db, "Users");
 const projectsCollection = collection(db, "Projects");

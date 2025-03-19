@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
+import { Swiper as SwiperType } from 'swiper';
 import { Navigation, Autoplay } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
@@ -16,7 +17,7 @@ interface CarouselProps {
 }
 
 export default function ImageCarousel({ images, slidesPerView, className }: CarouselProps) {
-    const swiperRef = useRef<any>(null);
+    const swiperRef = useRef<SwiperType | null>(null);
 
     const getBreakpoints = (slidesPerView: number) => {
         if (slidesPerView === 5) {

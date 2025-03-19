@@ -5,7 +5,7 @@ export const loginAdmin = async (email: string, password: string) => {
     try {
         const userCredential = await signInWithEmailAndPassword(auth, email, password);
         return userCredential.user;
-    } catch (error) {
+    } catch (_) {
         throw new Error("Invalid email or password.");
     }
 };
