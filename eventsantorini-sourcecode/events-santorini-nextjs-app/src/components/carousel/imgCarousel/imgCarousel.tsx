@@ -59,7 +59,7 @@ export default function ImageCarousel({ images, slidesPerView, className }: Caro
                 >
                     {images.map((img) => (
                         <SwiperSlide key={img.id}>
-                            <div className={clsx(styles.imageCard, className)}>
+                            <div className={clsx(styles.imageCard, className && styles[className])}>
                                 <img src={img.file} alt={img.tagname} className={styles.image} />
                                 <div className={styles.caption}>
                                     <h3>{img.title}</h3>

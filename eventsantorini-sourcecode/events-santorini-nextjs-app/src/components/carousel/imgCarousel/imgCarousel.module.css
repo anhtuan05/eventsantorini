@@ -59,6 +59,6 @@
 }
 
 
-:global(.imgCarouselOneItem) {
+.imgCarouselOneItem {
     height: auto;
 }
